@@ -1,0 +1,105 @@
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+.QuotationForm{
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 100vh;
+    background: #fff;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+form {
+  background: #fff;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.row1 input{
+    width: 30%;
+}
+.row2 input{
+    width: 47%;
+}
+hr{
+    border: 3px solid black;
+}
+.row1 ,.row2{
+    border: 0px solid red;
+    display: flex;
+    justify-content: space-around;}
+
+h2, h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+label {
+  display: inline-block;
+  width: 150px;
+  font-weight: bold;
+  color: #555;
+}
+
+input, textarea {
+  width: calc(100% - 160px);
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+div {
+  margin-bottom: 15px;
+}
+
+button {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #4CAF50;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+button[type="button"] {
+  background: #2196F3;
+  margin-top: 10px;
+}
+
+button[type="button"]:hover {
+  background: #1976D2;
+}
+
+/* Items Table */
+.items-row {
+  display: grid;
+  grid-template-columns: 60px 150px 120px 70px 80px 80px 100px;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.items-row input {
+  width: 100%;
+}
