@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Royal-Brand/static/css/main.142d933c.css",
+    "main.js": "/Royal-Brand/static/js/main.8ea9c521.js",
+    "static/js/977.35ef73c6.chunk.js": "/Royal-Brand/static/js/977.35ef73c6.chunk.js",
+    "static/js/455.87a8f127.chunk.js": "/Royal-Brand/static/js/455.87a8f127.chunk.js",
+    "static/js/453.f04d592f.chunk.js": "/Royal-Brand/static/js/453.f04d592f.chunk.js",
+    "static/media/logo.png": "/Royal-Brand/static/media/logo.03e6be566ceb1971ba22.png",
+    "index.html": "/Royal-Brand/index.html",
+    "main.142d933c.css.map": "/Royal-Brand/static/css/main.142d933c.css.map",
+    "main.8ea9c521.js.map": "/Royal-Brand/static/js/main.8ea9c521.js.map",
+    "977.35ef73c6.chunk.js.map": "/Royal-Brand/static/js/977.35ef73c6.chunk.js.map",
+    "455.87a8f127.chunk.js.map": "/Royal-Brand/static/js/455.87a8f127.chunk.js.map",
+    "453.f04d592f.chunk.js.map": "/Royal-Brand/static/js/453.f04d592f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.142d933c.css",
+    "static/js/main.8ea9c521.js"
+  ]
+}
